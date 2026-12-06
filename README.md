@@ -27,9 +27,9 @@ As regiões Niño 3, Niño 3.4 e Niño 4 se sobrepõem parcialmente. Elas não r
 
 ## Como o programa funciona
 
-1. O usuário informa quais boias quer monitorar
-2. O programa reserva dinamicamente memória para armazenar os registros.
-3. Para cada registro, cria uma identificação, define uma média histórica de referência e simula uma variação de temperatura.
+1. O usuário informa qual boia quer monitorar
+2. O programa reserva dinamicamente memória para armazenar os registros
+3. Para cada registro, cria uma identificação, define uma média histórica de referência e simula uma variação de temperatura
 4. A função `avaliarBoia()` calcula a anomalia:
 
    **Anomalia = Temperatura atual − Média histórica**
@@ -37,7 +37,7 @@ As regiões Niño 3, Niño 3.4 e Niño 4 se sobrepõem parcialmente. Elas não r
 6. Os resultados são gravados em um arquivo de texto.
 7. Ao final, a memória reservada é liberada.
 
-Na versão atual, todas as regiões utilizam a média histórica de referência de **26,5 °C**. A variação simulada é sorteada entre **−1,5 °C e +2,5 °C**, produzindo temperaturas diferentes em cada execução.
+A variação simulada é sorteada entre **−1,5 °C e +2,5 °C**, produzindo temperaturas diferentes em cada execução.
 
 ## Classificações utilizadas no programa
 
