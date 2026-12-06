@@ -2,7 +2,7 @@
 
 ## Sobre o projeto
 
-Este projeto, desenvolvido em linguagem C para a disciplina de Algoritmos e Programação, simula o monitoramento da temperatura da superfície do mar em diferentes regiões do Oceano Pacífico. Seu objetivo é calcular anomalias de temperatura — diferenças entre a temperatura observada e uma média de referência — e relacioná-las às fases do fenômeno El Niño–Oscilação Sul (ENSO).
+Este projeto, desenvolvido em linguagem C para a disciplina de Programação em Funções (Engenharia de Controle e Automação - UERGS), simula o monitoramento da temperatura da superfície do mar em diferentes regiões do Oceano Pacífico. Seu objetivo é calcular anomalias de temperatura — diferenças entre a temperatura observada e uma média de referência — e relacioná-las às fases do fenômeno El Niño–Oscilação Sul (ENSO).
 
 O ENSO é um fenômeno climático natural associado a variações periódicas na temperatura da superfície do mar e na circulação atmosférica sobre o Pacífico tropical. Suas principais fases são **El Niño** (aquecimento anômalo), **La Niña** (resfriamento anômalo) e **Neutro**.
 
@@ -27,14 +27,14 @@ As regiões Niño 3, Niño 3.4 e Niño 4 se sobrepõem parcialmente. Elas não r
 
 ## Como o programa funciona
 
-1. O usuário informa quantas regiões/boias deseja simular.
+1. O usuário informa quais boias quer monitorar
 2. O programa reserva dinamicamente memória para armazenar os registros.
 3. Para cada registro, cria uma identificação, define uma média histórica de referência e simula uma variação de temperatura.
 4. A função `avaliarBoia()` calcula a anomalia:
 
    **Anomalia = Temperatura atual − Média histórica**
 5. Com base na anomalia, o programa atribui uma classificação simplificada.
-6. Os resultados são exibidos no terminal e gravados em um arquivo de texto chamado `relatorio_elninho.txt`.
+6. Os resultados são gravados em um arquivo de texto.
 7. Ao final, a memória reservada é liberada.
 
 Na versão atual, todas as regiões utilizam a média histórica de referência de **26,5 °C**. A variação simulada é sorteada entre **−1,5 °C e +2,5 °C**, produzindo temperaturas diferentes em cada execução.
@@ -119,5 +119,5 @@ Ao organizar temperaturas, calcular anomalias e gerar relatórios, o projeto dem
 
 ---
 
-**Projeto acadêmico — Linguagem C | Algoritmos e Programação | 2026**
+**Projeto acadêmico — Linguagem C | Programação em Funções | 2026**
 
